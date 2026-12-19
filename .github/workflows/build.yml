@@ -1,5 +1,4 @@
-
-name: CART3R Android APK
+: CART3R Android APK
 
 on:
   workflow_dispatch:
